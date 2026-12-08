@@ -1,6 +1,6 @@
 /* أكاديمية سايبر - Service Worker
    غيّر رقم VERSION مع كل تحديث عشان الكاش القديم يتمسح. */
-const VERSION = 'v26';
+const VERSION = 'v27';
 const CACHE = 'cyber-academy-' + VERSION;
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
